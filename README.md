@@ -9,4 +9,4 @@
 - JavaScript (OOP)
   
 ### 🔗 Link to view
-[DEMO LINK](https://k-shestakov.github.io/2048-game/)
+[DEMO LINK](https://s-kostiantyn.github.io/2048-game/)
